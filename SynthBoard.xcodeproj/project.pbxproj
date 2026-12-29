@@ -1,0 +1,540 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		036DB3FF7837522AC33EA647 /* ScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7865B630F63CD3B9B6B5692 /* ScreenView.swift */; };
+		0EEDBD5E077473843C18D90E /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29C6E64C78CCB5577E7F125B /* KeyboardViewController.swift */; };
+		128ABE7C5D078D6211D06AEE /* BoardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 797A70179B8FD544B269311B /* BoardTheme.swift */; };
+		1A8148A42826E56A0D64A67E /* SynthBoardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0ED3A5782ED27CDE3FD1CE0 /* SynthBoardController.swift */; };
+		272A54A6E60FFE75A820C0BA /* SynthBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB57101471485BDBDCC0B0C /* SynthBoardView.swift */; };
+		3AC4A31CE2F84D954C021DA3 /* ScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7865B630F63CD3B9B6B5692 /* ScreenView.swift */; };
+		408F578EB2E14685AEE91B74 /* SynthAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0251464BE3002A3ED62EDE /* SynthAudioEngine.swift */; };
+		4866E33C3A4ECF699B64418A /* KeycapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939114CCB9091D284DE9D3A7 /* KeycapView.swift */; };
+		4906B40362C91830203594B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F44A8A9D2DFECFB47E0C377C /* Assets.xcassets */; };
+		5AE450C0C92716EA4E3453E4 /* RecordingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFB18055AF8BA82DF57F0385 /* RecordingStore.swift */; };
+		5D915F1283A77260092D8C71 /* SynthSequence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26D03A4E6AB443FAD2890FC5 /* SynthSequence.swift */; };
+		5FD1ABE54BBC1946F5647D35 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B02F1A8C839D2DC53D202C1 /* RootView.swift */; };
+		61768A2B6BF1930A1558F0F0 /* SynthBoardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0ED3A5782ED27CDE3FD1CE0 /* SynthBoardController.swift */; };
+		762C5761276C472DDA98E4FE /* KeycapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939114CCB9091D284DE9D3A7 /* KeycapView.swift */; };
+		7DECEB158B8578DE76B5B45C /* KeyboardLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4051605B011DF16B0ECF12 /* KeyboardLayout.swift */; };
+		88B14A24BB5722AF630D18EE /* KeyboardLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4051605B011DF16B0ECF12 /* KeyboardLayout.swift */; };
+		8B3B20A699704D7A1BD503FD /* SynthSequence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26D03A4E6AB443FAD2890FC5 /* SynthSequence.swift */; };
+		9276B2FAF0D097F1E0E48E12 /* SynthAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0251464BE3002A3ED62EDE /* SynthAudioEngine.swift */; };
+		9DBE96150FCC4129700A73A1 /* SynthBoardKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8E97A21B4702F70CE4677341 /* SynthBoardKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B0DB4EB6F39CB328674980BD /* SynthBoardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC955BE13D7B366223AF2F53 /* SynthBoardApp.swift */; };
+		B6ABE07C74DA4B2E4EC28CD0 /* BoardChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE92F0D7D541878258310D10 /* BoardChrome.swift */; };
+		BA570846F2C29B2580BBAB0C /* BoardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 797A70179B8FD544B269311B /* BoardTheme.swift */; };
+		C6845C05EE5D0178704D5C75 /* SynthBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB57101471485BDBDCC0B0C /* SynthBoardView.swift */; };
+		F296913204759067A2A5699C /* BoardChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE92F0D7D541878258310D10 /* BoardChrome.swift */; };
+		F9D27FE4E5388321DEDD2103 /* RecordingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFB18055AF8BA82DF57F0385 /* RecordingStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		733E99D0C7CA7137CF03F6CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BD8C4CB4202F8C45FC733652 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38514A6832EC892158BEBA05;
+			remoteInfo = SynthBoardKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D57F2E27AA312E898166A917 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9DBE96150FCC4129700A73A1 /* SynthBoardKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		26D03A4E6AB443FAD2890FC5 /* SynthSequence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SynthSequence.swift; sourceTree = "<group>"; };
+		29C6E64C78CCB5577E7F125B /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		361770E2F2D08280B30249D0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3B4051605B011DF16B0ECF12 /* KeyboardLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardLayout.swift; sourceTree = "<group>"; };
+		58A2447C5F2622D94696D894 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5BB57101471485BDBDCC0B0C /* SynthBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SynthBoardView.swift; sourceTree = "<group>"; };
+		797A70179B8FD544B269311B /* BoardTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardTheme.swift; sourceTree = "<group>"; };
+		7B02F1A8C839D2DC53D202C1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		8133DE541C5DB0D03EF7C8B2 /* SynthBoardKeyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SynthBoardKeyboard.entitlements; sourceTree = "<group>"; };
+		8E97A21B4702F70CE4677341 /* SynthBoardKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SynthBoardKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		939114CCB9091D284DE9D3A7 /* KeycapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeycapView.swift; sourceTree = "<group>"; };
+		AC955BE13D7B366223AF2F53 /* SynthBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SynthBoardApp.swift; sourceTree = "<group>"; };
+		ACAA527DB42227091C9ACC9E /* SynthBoard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SynthBoard.entitlements; sourceTree = "<group>"; };
+		B0ED3A5782ED27CDE3FD1CE0 /* SynthBoardController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SynthBoardController.swift; sourceTree = "<group>"; };
+		BE0251464BE3002A3ED62EDE /* SynthAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SynthAudioEngine.swift; sourceTree = "<group>"; };
+		C7865B630F63CD3B9B6B5692 /* ScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenView.swift; sourceTree = "<group>"; };
+		F44A8A9D2DFECFB47E0C377C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FBEAC79AA3AAB9362E18D761 /* SynthBoard.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SynthBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE92F0D7D541878258310D10 /* BoardChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardChrome.swift; sourceTree = "<group>"; };
+		FFB18055AF8BA82DF57F0385 /* RecordingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06AB63AD512AF427783574FA /* SynthBoard */ = {
+			isa = PBXGroup;
+			children = (
+				60DA00E17F6728A7D1123BA4 /* App */,
+				F44A8A9D2DFECFB47E0C377C /* Assets.xcassets */,
+				58A2447C5F2622D94696D894 /* Info.plist */,
+				ACAA527DB42227091C9ACC9E /* SynthBoard.entitlements */,
+			);
+			path = SynthBoard;
+			sourceTree = "<group>";
+		};
+		0AF69FC18E6315F6180ABF1B = {
+			isa = PBXGroup;
+			children = (
+				24E72F3FA54EE96D271FBF3A /* Shared */,
+				06AB63AD512AF427783574FA /* SynthBoard */,
+				2591C74E25078B6DF28369C4 /* SynthBoardKeyboard */,
+				1B4EE04A540DBE9BB4A4887B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B4EE04A540DBE9BB4A4887B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FBEAC79AA3AAB9362E18D761 /* SynthBoard.app */,
+				8E97A21B4702F70CE4677341 /* SynthBoardKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		24E72F3FA54EE96D271FBF3A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FE92F0D7D541878258310D10 /* BoardChrome.swift */,
+				797A70179B8FD544B269311B /* BoardTheme.swift */,
+				3B4051605B011DF16B0ECF12 /* KeyboardLayout.swift */,
+				939114CCB9091D284DE9D3A7 /* KeycapView.swift */,
+				FFB18055AF8BA82DF57F0385 /* RecordingStore.swift */,
+				C7865B630F63CD3B9B6B5692 /* ScreenView.swift */,
+				BE0251464BE3002A3ED62EDE /* SynthAudioEngine.swift */,
+				B0ED3A5782ED27CDE3FD1CE0 /* SynthBoardController.swift */,
+				5BB57101471485BDBDCC0B0C /* SynthBoardView.swift */,
+				26D03A4E6AB443FAD2890FC5 /* SynthSequence.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		2591C74E25078B6DF28369C4 /* SynthBoardKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				361770E2F2D08280B30249D0 /* Info.plist */,
+				29C6E64C78CCB5577E7F125B /* KeyboardViewController.swift */,
+				8133DE541C5DB0D03EF7C8B2 /* SynthBoardKeyboard.entitlements */,
+			);
+			path = SynthBoardKeyboard;
+			sourceTree = "<group>";
+		};
+		60DA00E17F6728A7D1123BA4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7B02F1A8C839D2DC53D202C1 /* RootView.swift */,
+				AC955BE13D7B366223AF2F53 /* SynthBoardApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		38514A6832EC892158BEBA05 /* SynthBoardKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DECA94DC48FB37CA4E2BAAF /* Build configuration list for PBXNativeTarget "SynthBoardKeyboard" */;
+			buildPhases = (
+				CC50F002CBBCB93A93C04033 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SynthBoardKeyboard;
+			packageProductDependencies = (
+			);
+			productName = SynthBoardKeyboard;
+			productReference = 8E97A21B4702F70CE4677341 /* SynthBoardKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E65731C7F6526710F1AF6D21 /* SynthBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF67F216E71AEF4CEB4B166F /* Build configuration list for PBXNativeTarget "SynthBoard" */;
+			buildPhases = (
+				839BA44C9A83E3FF3A812F65 /* Sources */,
+				1339B0963BB96F47A4FFEA49 /* Resources */,
+				D57F2E27AA312E898166A917 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				06D542CA23A2AE3A533A1F40 /* PBXTargetDependency */,
+			);
+			name = SynthBoard;
+			packageProductDependencies = (
+			);
+			productName = SynthBoard;
+			productReference = FBEAC79AA3AAB9362E18D761 /* SynthBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BD8C4CB4202F8C45FC733652 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					38514A6832EC892158BEBA05 = {
+						DevelopmentTeam = 8PQR26VG3C;
+						ProvisioningStyle = Automatic;
+					};
+					E65731C7F6526710F1AF6D21 = {
+						DevelopmentTeam = 8PQR26VG3C;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3B49B21EBC31E919B151E062 /* Build configuration list for PBXProject "SynthBoard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0AF69FC18E6315F6180ABF1B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1B4EE04A540DBE9BB4A4887B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E65731C7F6526710F1AF6D21 /* SynthBoard */,
+				38514A6832EC892158BEBA05 /* SynthBoardKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1339B0963BB96F47A4FFEA49 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4906B40362C91830203594B5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		839BA44C9A83E3FF3A812F65 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6ABE07C74DA4B2E4EC28CD0 /* BoardChrome.swift in Sources */,
+				128ABE7C5D078D6211D06AEE /* BoardTheme.swift in Sources */,
+				7DECEB158B8578DE76B5B45C /* KeyboardLayout.swift in Sources */,
+				4866E33C3A4ECF699B64418A /* KeycapView.swift in Sources */,
+				F9D27FE4E5388321DEDD2103 /* RecordingStore.swift in Sources */,
+				5FD1ABE54BBC1946F5647D35 /* RootView.swift in Sources */,
+				3AC4A31CE2F84D954C021DA3 /* ScreenView.swift in Sources */,
+				9276B2FAF0D097F1E0E48E12 /* SynthAudioEngine.swift in Sources */,
+				B0DB4EB6F39CB328674980BD /* SynthBoardApp.swift in Sources */,
+				61768A2B6BF1930A1558F0F0 /* SynthBoardController.swift in Sources */,
+				272A54A6E60FFE75A820C0BA /* SynthBoardView.swift in Sources */,
+				8B3B20A699704D7A1BD503FD /* SynthSequence.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC50F002CBBCB93A93C04033 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F296913204759067A2A5699C /* BoardChrome.swift in Sources */,
+				BA570846F2C29B2580BBAB0C /* BoardTheme.swift in Sources */,
+				88B14A24BB5722AF630D18EE /* KeyboardLayout.swift in Sources */,
+				0EEDBD5E077473843C18D90E /* KeyboardViewController.swift in Sources */,
+				762C5761276C472DDA98E4FE /* KeycapView.swift in Sources */,
+				5AE450C0C92716EA4E3453E4 /* RecordingStore.swift in Sources */,
+				036DB3FF7837522AC33EA647 /* ScreenView.swift in Sources */,
+				408F578EB2E14685AEE91B74 /* SynthAudioEngine.swift in Sources */,
+				1A8148A42826E56A0D64A67E /* SynthBoardController.swift in Sources */,
+				C6845C05EE5D0178704D5C75 /* SynthBoardView.swift in Sources */,
+				5D915F1283A77260092D8C71 /* SynthSequence.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		06D542CA23A2AE3A533A1F40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 38514A6832EC892158BEBA05 /* SynthBoardKeyboard */;
+			targetProxy = 733E99D0C7CA7137CF03F6CE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		54E5FF52C1109A91D8C2B318 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SynthBoard/SynthBoard.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SynthBoard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard;
+				PRODUCT_NAME = SynthBoard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		827243E562A02AE5600E6747 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8PQR26VG3C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A64E6D6229036C9677A9AFBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SynthBoard/SynthBoard.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SynthBoard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard;
+				PRODUCT_NAME = SynthBoard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DBD0D50DFFEB48A1573476B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8PQR26VG3C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EF9ABCD701D65B228ACA94CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = SynthBoardKeyboard/SynthBoardKeyboard.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SynthBoardKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard.keyboard;
+				PRODUCT_NAME = SynthBoardKeyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FCBE359759077A3B97BFDE39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = SynthBoardKeyboard/SynthBoardKeyboard.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SynthBoardKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard.keyboard;
+				PRODUCT_NAME = SynthBoardKeyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DECA94DC48FB37CA4E2BAAF /* Build configuration list for PBXNativeTarget "SynthBoardKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF9ABCD701D65B228ACA94CE /* Debug */,
+				FCBE359759077A3B97BFDE39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3B49B21EBC31E919B151E062 /* Build configuration list for PBXProject "SynthBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBD0D50DFFEB48A1573476B5 /* Debug */,
+				827243E562A02AE5600E6747 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BF67F216E71AEF4CEB4B166F /* Build configuration list for PBXNativeTarget "SynthBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54E5FF52C1109A91D8C2B318 /* Debug */,
+				A64E6D6229036C9677A9AFBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BD8C4CB4202F8C45FC733652 /* Project object */;
+}

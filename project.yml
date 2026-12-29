@@ -1,0 +1,55 @@
+name: SynthBoard
+options:
+  bundleIdPrefix: com.shashwath
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    DEVELOPMENT_TEAM: 8PQR26VG3C
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_STRICT_CONCURRENCY: minimal
+targets:
+  SynthBoard:
+    type: application
+    platform: iOS
+    sources:
+      - path: SynthBoard
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shashwath.synthboard
+        PRODUCT_NAME: SynthBoard
+        INFOPLIST_FILE: SynthBoard/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_ENTITLEMENTS: SynthBoard/SynthBoard.entitlements
+    dependencies:
+      - target: SynthBoardKeyboard
+        embed: true
+  SynthBoardKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: SynthBoardKeyboard
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shashwath.synthboard.keyboard
+        PRODUCT_NAME: SynthBoardKeyboard
+        INFOPLIST_FILE: SynthBoardKeyboard/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES
+        CODE_SIGN_ENTITLEMENTS: SynthBoardKeyboard/SynthBoardKeyboard.entitlements
+        SKIP_INSTALL: YES
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
