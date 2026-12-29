@@ -26,7 +26,7 @@ xcodebuild -project SynthBoard.xcodeproj -scheme SynthBoard \
   -derivedDataPath build-release -allowProvisioningUpdates build
 xcrun devicectl device install app --device <DEVICE_UDID> \
   build-release/Build/Products/Release-iphoneos/SynthBoard.app
-xcrun devicectl device process launch --device <DEVICE_UDID> com.shashwath.synthboard
+xcrun devicectl device process launch --device <DEVICE_UDID> com.bhabha.synthboard
 ```
 
 If your team ID differs from `8PQR26VG3C`, update `DEVELOPMENT_TEAM` and the bundle IDs in `project.yml` and the App Group in both entitlements files.

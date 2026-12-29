@@ -302,7 +302,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhabha.synthboard;
 				PRODUCT_NAME = SynthBoard;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -385,7 +385,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhabha.synthboard;
 				PRODUCT_NAME = SynthBoard;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -474,7 +474,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard.keyboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhabha.synthboard.keyboard;
 				PRODUCT_NAME = SynthBoardKeyboard;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -496,7 +496,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.shashwath.synthboard.keyboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhabha.synthboard.keyboard;
 				PRODUCT_NAME = SynthBoardKeyboard;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
